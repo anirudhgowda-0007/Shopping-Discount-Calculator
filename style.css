@@ -32,3 +32,29 @@
     border-radius: 8px;
     border: 2px solid black;
 }
+.cd-button{
+    width:90%;
+    background-color: dodgerblue;
+    color:#eaf0f8;
+    margin-top:12px;
+    margin-bottom:8px;
+    padding:12px;
+    border: 2px solid dodgerblue ;
+    border-radius: 12px;
+    font-family: "Roboto";   
+}
+.originalamount{
+    margin-left:100vh;
+}
+.discountamount{
+     margin-left:100vh;
+}
+.finalamount{
+    margin-left:100vh;
+}
+.savedinfo{
+    text-align: center;
+    color:green;
+    font-family:"Roboto";
+    font-weight: bold;
+}
