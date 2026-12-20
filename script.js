@@ -20,5 +20,7 @@ function  calculateButton(){
        discountAmountValue.textContent="₹"+discount
        finalAmountValue.textContent="₹"+finalAmount
 
+       savedAmountValue.textContent="You saved ₹" +discount
+
     }
 }
