@@ -43,6 +43,19 @@
     border-radius: 12px;
     font-family: "Roboto";   
 }
+.cd-button:hover{
+    background-color: rgb(4, 130, 255); 
+    animation:button 0.4s alternate;
+}
+@keyframes button {
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.01);
+    }
+    
+}
 .originalamount{
     margin-left:50%;
 }
