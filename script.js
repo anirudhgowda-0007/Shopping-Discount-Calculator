@@ -13,4 +13,9 @@ function  calculateButton(){
        
        shoppingAmountValue=parseInt( shoppingAmountValue)
        originalAmountValue.textContent=shoppingAmountValue
+
+       let discount = shoppingAmountValue * 10 / 100;
+       let finalAmount = shoppingAmountValue - discount;
+
+    }
 }
