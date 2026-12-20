@@ -1,0 +1,15 @@
+.bg-container{
+    background-color:#eaf0f8;
+    height:100vh;
+    padding:32px;
+}
+.main-heading{
+    color:black;
+    font-family: "Roboto";
+    text-align: center;
+}
+.main-info{
+    color:grey;
+    font-family: "Roboto";
+    text-align: center;
+}
