@@ -1,3 +1,9 @@
 let shoppingAmountValue=document.getElementById("shoppingAmount")
 let originalAmountValue=document.getElementById("originalAmount")
 let discountAmountValue=document.getElementById("discountAmount")
+let finalAmountValue=document.getElementById("finalAmount")
+let savedAmountValue=document.getElementById("savedAmount")
+
+function  calculateButton(){
+    let shoppingAmountValue=document.getElementById("shoppingAmount").value;
+}
