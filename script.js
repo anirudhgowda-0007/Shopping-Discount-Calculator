@@ -17,5 +17,8 @@ function  calculateButton(){
        let discount = shoppingAmountValue * 10 / 100;
        let finalAmount = shoppingAmountValue - discount;
 
+       discountAmountValue.textContent="₹"+discount
+       finalAmountValue.textContent="₹"+finalAmount
+
     }
 }
