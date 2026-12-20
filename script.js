@@ -8,5 +8,9 @@ function  calculateButton(){
     let shoppingAmountValue=document.getElementById("shoppingAmount").value;
     if( shoppingAmountValue===""){
         savedAmountValue.textContent="Invalid Data"
-   }
+    }
+    else{
+       
+       shoppingAmountValue=parseInt( shoppingAmountValue)
+       originalAmountValue.textContent=shoppingAmountValue
 }
