@@ -13,3 +13,9 @@
     font-family: "Roboto";
     text-align: center;
 }
+.shopping-section{
+    background-color: white;
+    height:60vh;
+    border-radius: 12px;
+    box-shadow: #eaf0f8;
+}
