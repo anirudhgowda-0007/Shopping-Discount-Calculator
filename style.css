@@ -44,13 +44,13 @@
     font-family: "Roboto";   
 }
 .originalamount{
-    margin-left:100vh;
+    margin-left:50%;
 }
 .discountamount{
-     margin-left:100vh;
+     margin-left:50%;
 }
 .finalamount{
-    margin-left:100vh;
+    margin-left:50%;
 }
 .savedinfo{
     text-align: center;
